@@ -1,5 +1,5 @@
 context:
-  version: "2.17.3"
+  version: "2.17.4"
 
 package:
   name: astro-ls
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@astrojs/language-server/-/language-server-${{ version }}.tgz
-  sha256: 4b8e4a98e6aeec0ee72e4db4cdf0723da28994efc6cb371ac868ea777f019f88
+  sha256: f1dce0802f97c27cb102647bfb05bdf7fab7d58dea662c0bceb20b8eae096d42
 
 build:
   number: 0
